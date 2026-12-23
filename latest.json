@@ -1,1 +1,1 @@
-{"versionCode": 5, "versionName": "0.5", "url": "https://raw.githubusercontent.com/cunghung/uwah-dispatch-apk/main/uwah-dispatch.apk", "note": "填空改成數字鍵盤；備註最前面可以選「指定某某某司機」，司機名單可在「用範本填備註」裡編輯"}
+{"versionCode": 6, "versionName": "0.6", "url": "https://raw.githubusercontent.com/cunghung/uwah-dispatch-apk/main/uwah-dispatch.apk", "note": "「編輯司機」變成獨立按鈕，可記電話和備註（帶入時只出現名字）；備註可以按「回填空修改」回去改"}
