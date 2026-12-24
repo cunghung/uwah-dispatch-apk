@@ -1,1 +1,1 @@
-{"versionCode": 14, "versionName": "1.4", "url": "https://raw.githubusercontent.com/cunghung/uwah-dispatch-apk/main/uwah-dispatch.apk", "note": "修正版本號顯示（之前不管更新到哪一版，畫面都寫 1.1）；Lalamove 代填的修正同 v1.3"}
+{"versionCode": 15, "versionName": "1.5", "url": "https://raw.githubusercontent.com/cunghung/uwah-dispatch-apk/main/uwah-dispatch.apk", "note": "熊貓代填：地址清單裡有一筆跟填的地址一模一樣，會自動點它，不用再等人點；版本號顯示也修正了"}
